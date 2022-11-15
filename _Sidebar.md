@@ -5,3 +5,7 @@
 #### Entrega 2
 * [Video Presentación](video_presentacion2)
 * [Analisis de capacidad](documento_pruebas2)
+
+#### Entrega 3
+* [Video Presentación](video_presentacion3)
+* [Analisis de capacidad](documento_pruebas3)
